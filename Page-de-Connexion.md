@@ -1,5 +1,4 @@
 # User stories
-## Création compte
 
 ### Création compte
 
