@@ -2,7 +2,7 @@
 
 ### Création compte
 
-*Étant donné* que je suis visiteur, je veux accéder au site mais que je n’ai pas de compte,
+**Étant donné** que je suis visiteur, je veux accéder au site mais que je n’ai pas de compte,
 lorsque je clique sur « créer un compte »,
 alors un formulaire apparaît, demandant les informations nécessaires à l’inscription. 
 
