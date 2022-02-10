@@ -41,3 +41,9 @@ alors, je suis dirigé sur la page Connexion.
 Étant donné que je suis sur la barre de navigation de la page Gestion des tâches,
 lorsque je cliques sur Tableau de bord, Messagerie ou Calendrier,
 alors, je suis dirigé sur la page concernée.
+
+### Modale « ajouter une tâche » (professeur) valide
+
+Étant donné que je suis sur la modale d’ajout de tâches et que je suis professeur,
+lorsque je remplis dûment le formulaire et que j’ajoute le nom de mon élève,
+alors, la tâche est ajoutée sur le gestionnaire de tache de mon élève .
