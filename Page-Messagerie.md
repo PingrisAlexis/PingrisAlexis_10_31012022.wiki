@@ -1,4 +1,4 @@
-# User stories
+# User stories & Use case diagram
 
 ### Input message « entrez votre texte ici »
 
