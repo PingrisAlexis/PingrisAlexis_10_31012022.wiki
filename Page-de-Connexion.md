@@ -78,3 +78,5 @@ alors, un message apparaît m’informant que la ou les données sont invalides.
 Étant donné que je suis sur la page Login et que je veux me connecter,
 lorsque je rentre une bonne adresse mail, et un bon mot de passe,
 alors, je suis dirigé sur la page Tableau de bord.
+
+![Use Case Diagram](https://github.com/PingrisAlexis/PingrisAlexis_10_31012022/blob/main/images/p10_diagramme_connexion.jpeg)
