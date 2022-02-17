@@ -36,4 +36,4 @@ alors,la modale disparaît.
 lorsque je clique sur Mes tâches, Messagerie ou Tableau de bord,
 alors, je suis dirigé sur la page concernée.
 
-![Reservia desktop mock-up](https://github.com/PingrisAlexis/PingrisAlexis_10_31012022/blob/main/images/p10_diagramme_calendrier.jpeg)
+![Use Case Diagram](https://github.com/PingrisAlexis/PingrisAlexis_10_31012022/blob/main/images/p10_diagramme_calendrier.jpeg)
