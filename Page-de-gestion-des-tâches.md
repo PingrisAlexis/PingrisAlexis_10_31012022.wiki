@@ -46,4 +46,6 @@ alors, je suis dirigé sur la page concernée.
 
 Étant donné que je suis sur la modale d’ajout de tâches et que je suis professeur,
 lorsque je remplis dûment le formulaire et que j’ajoute le nom de mon élève,
-alors, la tâche est ajoutée sur le gestionnaire de tache de mon élève .
+alors, la tâche est ajoutée sur le gestionnaire de tache de mon élève.
+
+![Use Case Diagram](https://github.com/PingrisAlexis/PingrisAlexis_10_31012022/blob/main/images/p10_diagramme_taches.jpeg)
