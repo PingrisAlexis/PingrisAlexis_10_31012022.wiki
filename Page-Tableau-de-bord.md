@@ -16,3 +16,5 @@ alors, je suis dirigé sur la page concernée.
 Étant donné que je suis connecté, 
 lorsque je suis sur le tableau de bord,
 alors, je peux consulter mes taches importantes à réaliser, le nombre de messages non lu, ainsi que les évènements mensuel à venir.
+
+![Use Case Diagram](https://github.com/PingrisAlexis/PingrisAlexis_10_31012022/blob/main/images/p10_diagramme_tableaudebord.jpeg)
