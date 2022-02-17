@@ -77,3 +77,5 @@ alors, je suis dirigé sur la page  Connexion.
 Étant donné que je suis sur la barre de navigation de la page messagerie,
 lorsque je clique sur Tableau de bord, Mes tâches ou Calendrier,
 alors, je suis dirigé sur la page concernée.
+
+![Use Case Diagram](https://github.com/PingrisAlexis/PingrisAlexis_10_31012022/blob/main/images/p10_diagramme_messagerie.jpeg)
