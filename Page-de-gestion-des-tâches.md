@@ -1,4 +1,4 @@
-# User stories & Use case diagramm
+# User stories & Use case diagram
 
 ### Bouton « ajouter une tâche »
 
